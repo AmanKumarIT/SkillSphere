@@ -1,4 +1,3 @@
-# SkillSphere
 
 <p align="center">
   <h1 align="center">🌐 SkillSphere</h1>
